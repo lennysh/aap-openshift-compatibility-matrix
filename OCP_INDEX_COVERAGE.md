@@ -4,7 +4,7 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 
 **OCP index tags scanned:** 4.11, 4.12, 4.13, 4.14, 4.15, 4.16, 4.17, 4.18, 4.19, 4.20, 4.21, 4.22, 4.23, 5.0, 5.1
 
-**Unique operator CSVs:** 264
+**Unique operator CSVs:** 266
 
 ## CSV → OpenShift index versions (by AAP release)
 
@@ -205,6 +205,8 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 | `aap-operator.v2.5.0-0.1793401855` | 2026-10-30 23:10:55 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.5.0-0.1793872036` | 2026-11-05 09:47:16 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.5.0-0.1793872138` | 2026-11-05 09:48:58 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.5.0-0.1795521448` | 2026-11-24 11:57:28 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.5.0-0.1795524930` | 2026-11-24 12:55:30 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 
 ### AAP 2.6
 
