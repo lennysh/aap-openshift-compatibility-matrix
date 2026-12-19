@@ -4,7 +4,7 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 
 **OCP index tags scanned:** 4.11, 4.12, 4.13, 4.14, 4.15, 4.16, 4.17, 4.18, 4.19, 4.20, 4.21, 4.22, 4.23, 5.0, 5.1
 
-**Unique operator CSVs:** 284
+**Unique operator CSVs:** 292
 
 ## CSV → OpenShift index versions (by AAP release)
 
@@ -122,6 +122,8 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 | `aap-operator.v2.4.0-0.1795691912` | 2026-11-26 11:18:32 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.4.0-0.1796917445` | 2026-12-10 15:44:05 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.4.0-0.1796922635` | 2026-12-10 17:10:35 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.4.0-0.1797516120` | 2026-12-17 14:02:00 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.4.0-0.1797522955` | 2026-12-17 15:55:55 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 
 ### AAP 2.5
 
@@ -215,6 +217,8 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 | `aap-operator.v2.5.0-0.1796073863` | 2026-11-30 21:24:23 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.5.0-0.1796915281` | 2026-12-10 15:08:01 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 | `aap-operator.v2.5.0-0.1796915313` | 2026-12-10 15:08:33 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.5.0-0.1797553799` | 2026-12-18 00:29:59 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
+| `aap-operator.v2.5.0-0.1797555191` | 2026-12-18 00:53:11 UTC | 4.12, 4.14, 4.16, 4.18-4.20 |
 
 ### AAP 2.6
 
@@ -276,6 +280,8 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 | `aap-operator.v2.6.0-0.1796204974` | 2026-12-02 09:49:34 UTC | 4.14, 4.16, 4.18-5.0 |
 | `aap-operator.v2.6.0-0.1797010737` | 2026-12-11 17:38:57 UTC | 4.14, 4.16, 4.18-5.0 |
 | `aap-operator.v2.6.0-0.1797010874` | 2026-12-11 17:41:14 UTC | 4.14, 4.16, 4.18-5.0 |
+| `aap-operator.v2.6.0-0.1797526019` | 2026-12-17 16:46:59 UTC | 4.14, 4.16, 4.18-5.0 |
+| `aap-operator.v2.6.0-0.1797526312` | 2026-12-17 16:51:52 UTC | 4.14, 4.16, 4.18-5.0 |
 
 ### AAP 2.7
 
@@ -321,3 +327,5 @@ Every Ansible Automation Platform operator build (CSV) currently published in th
 | `aap-operator.v2.7.0-0.1796272882` | 2026-12-03 04:41:22 UTC | 4.14, 4.16, 4.18-5.1 |
 | `aap-operator.v2.7.0-0.1797000820` | 2026-12-11 14:53:40 UTC | 4.14, 4.16, 4.18-5.1 |
 | `aap-operator.v2.7.0-0.1797000836` | 2026-12-11 14:53:56 UTC | 4.14, 4.16, 4.18-5.1 |
+| `aap-operator.v2.7.0-0.1797549981` | 2026-12-17 23:26:21 UTC | 4.14, 4.16, 4.18-5.1 |
+| `aap-operator.v2.7.0-0.1797550173` | 2026-12-17 23:29:33 UTC | 4.14, 4.16, 4.18-5.1 |
